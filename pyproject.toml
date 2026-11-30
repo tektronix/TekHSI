@@ -431,7 +431,6 @@ setenv =
 commands_pre =
 
 [testenv:docs]
-basepython = {env:DOC_PYTHON_VERSION}
 deps =
     -rdocs/requirements.txt
 commands_pre =
@@ -441,7 +440,6 @@ commands =
     mkdocs --verbose build --site-dir .results_{envname}
 
 [testenv:doctests]
-basepython = {env:DOC_PYTHON_VERSION}
 deps =
     -rdocs/requirements.txt
     -rtests/requirements.txt
