@@ -310,6 +310,7 @@ task-tags = ["FIXME", "FUTURE", "RELIC", "TODO"]
 force-sort-within-sections = false
 known-first-party = [
   "tekhsi",
+  "tm_data_types",
 ]
 known-local-folder = [
   "server",
