@@ -16,6 +16,17 @@ Valid subsections within a version are:
 
 ## Unreleased
 
+Things to be included in the next release go here.
+
+---
+
+## v1.3.0 (2026-12-04)
+
+### Merged Pull Requests
+
+- chore: update Python support to 3.15 and refresh dependencies ([#201](https://github.com/tektronix/TekHSI/pull/201))
+- gh-actions(deps): bump the gh-actions-dependencies group across 1 directory with 11 updates ([#193](https://github.com/tektronix/TekHSI/pull/193))
+
 ### Added
 
 - Added support for Python 3.14 and 3.15.
